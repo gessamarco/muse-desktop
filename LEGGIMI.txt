@@ -1,6 +1,6 @@
-MUSE DESKTOP v2.1.0 per Windows 10 / 11
-========================================
-Muse, come un vero programma sul tuo PC.
+MUSE DESKTOP v3.0.0 "LEGGERA" per Windows 10 / 11
+==================================================
+Muse, come un vero programma sul tuo PC. Ora in soli 3,3 MB.
 
 COSA FA
 -------
@@ -8,8 +8,17 @@ Muse Desktop apre il Muse ufficiale (muse.ai) a SCHERMO INTERO
 dentro una finestra propria, separata dal browser: nessuna barra
 laterale, nessun margine, solo Muse che riempie tutta la finestra.
 Accedi una volta sola con il tuo account: la sessione resta salvata
-sul tuo PC e agli avvii successivi entri diretto.
+sul tuo PC (nella cartella %APPDATA%\MuseDesktop) e agli avvii
+successivi entri diretto.
 Nient'altro: solo Muse, come un'applicazione installata.
+
+PERCHE' PESA COSI' POCO
+-----------------------
+Le versioni precedenti (fatte con Electron) si portavano dietro un
+intero browser e pesavano circa 71 MB. Questa versione "Leggera"
+usa invece il motore WebView2, il componente di Microsoft Edge
+gia' presente dentro Windows 10 e 11: il programma in se' e' un
+singolo file da 3,3 MB e non serve installare nient'altro.
 
 I COLORI: 6 TEMI
 ----------------
@@ -17,18 +26,19 @@ In alto, al centro della finestra, ci sono sei pallini colorati:
 non occupano spazio (stanno sopra la pagina, semitrasparenti, e si
 vedono bene quando ci passi il mouse). Un clic su un pallino cambia
 il tema:
-- Corallo (predefinito): crema chiaro e arancio corallo
-- Oceano: azzurro e blu
-- Bosco: verdi
-- Viola: viola
-- Tramonto: ambra calda
-- Notte: tema scuro
-Il tema applica alla pagina di Muse una tinta coordinata. La scelta resta salvata e si riapplica
-da sola a ogni avvio.
+- Corallo (predefinito): la pagina resta quella originale
+- Oceano: tinta blu
+- Bosco: tinta verde
+- Viola: tinta viola
+- Tramonto: tinta ambra calda
+- Notte: pagina piu' scura, riposante per gli occhi
+La scelta resta salvata sul tuo PC (file tema.txt nella cartella
+dei dati del programma) e si riapplica da sola a ogni avvio.
 
 Nota onesta sulla tinta: la pagina dentro la finestra e' il Muse
-ufficiale, invariato. L'effetto colore e' una tinta (filtro) applicata
-sopra la pagina dal programma, non una modifica della pagina di Muse.
+ufficiale, invariato. L'effetto colore e' una tinta (un filtro)
+applicata sopra la pagina dal programma, non una modifica della
+pagina di Muse.
 
 COS'E' MUSE
 -----------
@@ -45,28 +55,48 @@ E' gratuito con limiti di utilizzo; esistono piani a pagamento
 
 COME SI USA
 -----------
-1. Fai doppio clic su MuseDesktop-v2.1.0.exe: e' un programma
+1. Fai doppio clic su MuseDesktop-v3.0.0.exe: e' un programma
    portable, non serve installazione e non servono diritti di
    amministratore.
 2. La prima volta Windows SmartScreen potrebbe mostrare "Windows ha
    protetto il tuo PC": e' l'avviso standard per i programmi nuovi
-   senza firma digitale commerciale. Clicca "Ulteriori info" e poi
-   "Esegui comunque" SOLO se hai scaricato il file dalla pagina
-   GitHub ufficiale github.com/gessamarco/muse-desktop
+   senza firma digitale commerciale (vedi la nota qui sotto). Clicca
+   "Ulteriori info" e poi "Esegui comunque" SOLO se hai scaricato
+   il file dalla pagina GitHub ufficiale
+   github.com/gessamarco/muse-desktop
 3. Accedi con il tuo account sulla pagina ufficiale di Muse.
+
+NOTA SULLA FIRMA DIGITALE (trasparenza)
+---------------------------------------
+Questo programma NON e' firmato con una firma digitale commerciale:
+al momento non esiste un certificato di firma codice intestato
+all'autore. Per questo Windows SmartScreen, al primo avvio, puo'
+mostrare l'avviso "Windows ha protetto il tuo PC": e' il
+comportamento normale di Windows per qualsiasi programma nuovo e
+non firmato, e si supera con "Ulteriori info" -> "Esegui comunque".
+Le informazioni di versione dell'exe (nome prodotto "Muse Desktop",
+autore, versione 3.0.0) sono comunque complete e visibili da
+Proprieta' -> Dettagli del file.
+La firma vera e propria arrivera' con un certificato di firma
+codice intestato a Marco Gessa oppure con la pubblicazione sul
+Microsoft Store (dove a firmare e' Microsoft).
 
 PRIVACY
 -------
 Le credenziali le inserisci solo tu, solo sulla pagina ufficiale
 di Muse (muse.ai). Il programma non raccoglie ne' trasmette dati
 personali. La sessione resta sul tuo computer, nel profilo
-dell'app; il tema colore scelto e' salvato solo in locale.
+dell'app (%APPDATA%\MuseDesktop); il tema colore scelto e'
+salvato solo in locale.
 
 REQUISITI
 ---------
-Windows 10 (versione 2004 o successiva) oppure Windows 11, 64 bit,
-e una connessione a internet. Non serve installare browser
-aggiuntivi: la pagina di Muse gira dentro il programma.
+- Windows 10 oppure Windows 11, a 64 bit
+- WebView2 Runtime (il motore di Microsoft Edge): e' preinstallato
+  su Windows 10 e 11 aggiornati. Se mancasse, il programma te lo
+  segnala: si scarica gratis dal sito Microsoft cercando
+  "WebView2 Runtime", poi basta riavviare Muse Desktop.
+- Una connessione a internet per usare Muse.
 
 MARCHI E AUTORE
 ---------------
@@ -75,7 +105,8 @@ programma e' quella originale di Muse, perche' dentro la finestra
 c'e' il servizio ufficiale di Meta. Muse Desktop NON e' un prodotto
 Meta e non contiene codice Meta: e' un programma originale e
 indipendente creato da Marco Gessa (Mardok), che apre il servizio
-ufficiale Muse in una finestra dedicata a schermo intero, con i colori personalizzabili dai pallini in alto.
+ufficiale Muse in una finestra dedicata a schermo intero, con i
+colori personalizzabili dai pallini in alto.
 (c) 2026 Marco Gessa (Mardok) - Tutti i diritti riservati.
 Il programma e' gratuito per uso personale; il codice sorgente
 non e' pubblicato.

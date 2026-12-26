@@ -8,13 +8,15 @@
 
 Muse Desktop porta Muse in una finestra tutta sua, separata dal browser e sempre a portata di clic: lo avvii dal desktop, accedi una volta sola e da quel momento Muse è lì, pronto a lavorare con te — esattamente come un'applicazione installata. E puoi anche **cambiare i colori**: sei pallini in alto, un clic e la pagina di Muse cambia tinta.
 
-![Versione](https://img.shields.io/badge/versione-2.1.0-e8b64c)
+**Leggerissimo: solo 3,3 MB.** Muse Desktop usa il motore WebView2, già presente in Windows 10 e 11: niente browser incorporato da scaricare, solo il programma.
+
+![Versione](https://img.shields.io/badge/versione-3.0.0-e8b64c)
 ![Piattaforma](https://img.shields.io/badge/piattaforma-Windows%2010%2F11-0078d4)
 ![Licenza](https://img.shields.io/badge/licenza-Proprietaria-red)
 
 ![Screenshot reale di Muse Desktop](screenshot-muse-desktop-v2.1.png)
 
-*Screenshot reale di Muse Desktop 2.1.0: solo Muse a schermo intero e, in alto, i sei pallini dei colori. La pagina di Muse si carica all'avvio e riempie tutta la finestra.*
+*Screenshot reale di Muse Desktop: solo Muse a schermo intero e, in alto, i sei pallini dei colori. La pagina di Muse si carica all'avvio e riempie tutta la finestra.*
 
 ## Cos'è Muse
 
@@ -47,8 +49,8 @@ Il tema applica una tinta coordinata alla pagina di Muse: la pagina resta quella
 
 ## Come si usa
 
-1. **Scarica** `MuseDesktop-v2.1.0-Windows.zip` dalla sezione **Releases** di questa pagina
-2. **Estrai** lo zip ed esegui `MuseDesktop-v2.1.0.exe` — è un programma portatile: non richiede installazione né diritti di amministratore
+1. **Scarica** `MuseDesktop-v3.0.0-Windows.zip` dalla sezione **Releases** di questa pagina
+2. **Estrai** lo zip ed esegui `MuseDesktop-v3.0.0.exe` — è un programma portatile: non richiede installazione né diritti di amministratore
 3. **Accedi** con il tuo account sulla pagina ufficiale di Muse e inizia a lavorare
 
 Al primo avvio, Windows SmartScreen potrebbe mostrare l'avviso "Windows ha protetto il tuo PC": accade per ogni programma nuovo privo di firma digitale commerciale. Se hai scaricato il file da questa pagina GitHub, scegli "Ulteriori info" → "Esegui comunque".
@@ -56,6 +58,7 @@ Al primo avvio, Windows SmartScreen potrebbe mostrare l'avviso "Windows ha prote
 ## Requisiti
 
 - Windows 10 oppure Windows 11, a 64 bit
+- Il componente Microsoft WebView2 Runtime (già preinstallato su Windows 10/11 aggiornati; se mancasse, si scarica gratis dal sito Microsoft)
 - Una connessione a internet per usare Muse
 
 ## Privacy e sicurezza
