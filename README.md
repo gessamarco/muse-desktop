@@ -1,6 +1,6 @@
-# Muse Desktop — Solo Muse
+# Muse Desktop
 
-Versione desktop essenziale di Muse per Windows 10/11: **solo Muse, nient'altro**.
+Versione desktop essenziale di Muse per Windows 10/11.
 
 Niente pannello aggiuntivo, niente registrazione clip o video, niente screenshot, niente timer, niente note. Un doppio clic e si apre Muse.
 
@@ -13,7 +13,7 @@ Niente pannello aggiuntivo, niente registrazione clip o video, niente screenshot
 
 ## Download (Windows)
 
-Scarica `MuseDesktop-SoloMuse-v1.0.0-Windows.zip` dalla sezione **Releases**, estrailo e avvia `MuseDesktop.exe`. Non serve installazione, non servono diritti di amministratore.
+Scarica `MuseDesktop-v1.0.0-Windows.zip` dalla sezione **Releases**, estrailo e avvia `MuseDesktop.exe`. Non serve installazione, non servono diritti di amministratore.
 
 Al primo avvio Windows SmartScreen potrebbe mostrare "Windows ha protetto il tuo PC": è normale per i programmi senza firma digitale commerciale. Clicca "Ulteriori info" → "Esegui comunque" solo se hai scaricato il file da questa pagina GitHub ufficiale.
 

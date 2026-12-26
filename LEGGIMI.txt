@@ -1,7 +1,7 @@
-MUSE DESKTOP - SOLO MUSE per Windows 10 / 11
+MUSE DESKTOP per Windows 10 / 11
 =============================================
 Programma originale creato per Marco Gessa il 26 dicembre 2026.
-Versione essenziale: SOLO Muse, senza aggiunte.
+Versione essenziale, senza aggiunte.
 
 COSA FA
 -------
