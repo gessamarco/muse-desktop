@@ -1,44 +1,80 @@
-MUSE DESKTOP per Windows 10 / 11
-==================================
+MUSE DESKTOP v2.0.0 per Windows 10 / 11
+========================================
 Muse, come un vero programma sul tuo PC.
 
 COSA FA
 -------
-Muse Desktop porta Muse in una finestra tutta sua, separata
-dal browser: lo avvii dal desktop, accedi una volta sola e la
-sessione resta salvata in un profilo proprio e protetto.
-E' il Muse ufficiale completo, invariato, in una finestra
-pulita a schermo intero che si comporta come un'applicazione
-installata.
+Muse Desktop apre il Muse ufficiale (muse.ai) dentro una finestra
+propria, separata dal browser, con una cornice morbida e professionale
+in stile crema e corallo. Accedi una volta sola con il tuo account:
+la sessione resta salvata sul tuo PC e agli avvii successivi entri
+diretto. Nella barra laterale trovi i controlli essenziali della
+vista (Indietro, Avanti, Ricarica, Home) e il selettore dei colori.
+Nient'altro: solo Muse, come un'applicazione installata.
+
+I COLORI: 6 TEMI
+----------------
+Nella barra laterale, sezione "Colori", un clic cambia il tema:
+- Corallo (predefinito): crema chiaro e arancio corallo
+- Oceano: azzurro e blu
+- Bosco: verdi
+- Viola: viola
+- Tramonto: ambra calda
+- Notte: tema scuro
+Il tema colora subito tutta la cornice dell'app e applica alla pagina
+di Muse una tinta coordinata. La scelta resta salvata e si riapplica
+da sola a ogni avvio.
+
+Nota onesta sulla tinta: la pagina dentro la finestra e' il Muse
+ufficiale, invariato. L'effetto colore e' una tinta (filtro) applicata
+sopra la pagina dal programma, non una modifica della pagina di Muse.
+
+COS'E' MUSE
+-----------
+Muse e' l'agente personale IA di Meta (Meta Superintelligence Labs),
+basato sul modello Muse Spark. Non si limita a rispondere: svolge
+compiti per te — naviga sul web, compila moduli, crea documenti e
+immagini, si collega ad app e servizi tramite connettori — continua
+a lavorare in background e chiede conferma prima delle azioni
+importanti. Gira su un computer cloud dedicato (Muse Secure VM).
+E' disponibile nell'app Muse, sul sito muse.ai e su WhatsApp.
+Lanciato negli USA l'8 settembre 2026 e in Europa il 7 dicembre 2026.
+E' gratuito con limiti di utilizzo; esistono piani a pagamento
+(Power e Maximum) con limiti piu' alti.
 
 COME SI USA
 -----------
-1. Fai doppio clic su MuseDesktop.exe: non serve installazione
-   e non servono diritti di amministratore.
-2. La prima volta Windows SmartScreen potrebbe mostrare
-   "Windows ha protetto il tuo PC": e' l'avviso standard per i
-   programmi nuovi senza firma digitale commerciale. Clicca
-   "Ulteriori info" e poi "Esegui comunque" SOLO se hai
-   scaricato il file dalla pagina GitHub ufficiale
-   github.com/gessamarco/muse-desktop
+1. Fai doppio clic su MuseDesktop-v2.0.0.exe: e' un programma
+   portable, non serve installazione e non servono diritti di
+   amministratore.
+2. La prima volta Windows SmartScreen potrebbe mostrare "Windows ha
+   protetto il tuo PC": e' l'avviso standard per i programmi nuovi
+   senza firma digitale commerciale. Clicca "Ulteriori info" e poi
+   "Esegui comunque" SOLO se hai scaricato il file dalla pagina
+   GitHub ufficiale github.com/gessamarco/muse-desktop
 3. Accedi con il tuo account sulla pagina ufficiale di Muse.
 
 PRIVACY
 -------
-Le credenziali le inserisci solo tu, solo sulla pagina
-ufficiale di Muse. Il programma non raccoglie ne' trasmette
-dati personali. La sessione resta sul tuo computer, in:
-%APPDATA%\MuseDesktop
+Le credenziali le inserisci solo tu, solo sulla pagina ufficiale
+di Muse (muse.ai). Il programma non raccoglie ne' trasmette dati
+personali. La sessione resta sul tuo computer, nel profilo
+dell'app; il tema colore scelto e' salvato solo in locale.
 
 REQUISITI
 ---------
-Windows 10 versione 2004 o successiva, oppure Windows 11,
-64 bit, con Microsoft Edge oppure Google Chrome.
+Windows 10 (versione 2004 o successiva) oppure Windows 11, 64 bit,
+e una connessione a internet. Non serve installare browser
+aggiuntivi: la pagina di Muse gira dentro il programma.
 
-INFORMAZIONI
-------------
-Muse Desktop e' un programma originale e indipendente di
-Marco Gessa (Mardok). Non e' l'applicazione ufficiale di Meta
-e non contiene codice Meta: apre il servizio ufficiale Muse
-(muse.ai) in una finestra dedicata del tuo PC.
-(c) 2026 Marco Gessa - Tutti i diritti riservati.
+MARCHI E AUTORE
+---------------
+Muse e la sua icona (la "m" manoscritta) sono di Meta: l'icona del
+programma e' quella originale di Muse, perche' dentro la finestra
+c'e' il servizio ufficiale di Meta. Muse Desktop NON e' un prodotto
+Meta e non contiene codice Meta: e' un programma originale e
+indipendente creato da Marco Gessa (Mardok), che apre il servizio
+ufficiale Muse in una finestra dedicata con cornice personalizzabile.
+(c) 2026 Marco Gessa (Mardok) - Tutti i diritti riservati.
+Il programma e' gratuito per uso personale; il codice sorgente
+non e' pubblicato.
