@@ -1,28 +1,29 @@
-MUSE DESKTOP v2.0.0 per Windows 10 / 11
+MUSE DESKTOP v2.1.0 per Windows 10 / 11
 ========================================
 Muse, come un vero programma sul tuo PC.
 
 COSA FA
 -------
-Muse Desktop apre il Muse ufficiale (muse.ai) dentro una finestra
-propria, separata dal browser, con una cornice morbida e professionale
-in stile crema e corallo. Accedi una volta sola con il tuo account:
-la sessione resta salvata sul tuo PC e agli avvii successivi entri
-diretto. Nella barra laterale trovi i controlli essenziali della
-vista (Indietro, Avanti, Ricarica, Home) e il selettore dei colori.
+Muse Desktop apre il Muse ufficiale (muse.ai) a SCHERMO INTERO
+dentro una finestra propria, separata dal browser: nessuna barra
+laterale, nessun margine, solo Muse che riempie tutta la finestra.
+Accedi una volta sola con il tuo account: la sessione resta salvata
+sul tuo PC e agli avvii successivi entri diretto.
 Nient'altro: solo Muse, come un'applicazione installata.
 
 I COLORI: 6 TEMI
 ----------------
-Nella barra laterale, sezione "Colori", un clic cambia il tema:
+In alto, al centro della finestra, ci sono sei pallini colorati:
+non occupano spazio (stanno sopra la pagina, semitrasparenti, e si
+vedono bene quando ci passi il mouse). Un clic su un pallino cambia
+il tema:
 - Corallo (predefinito): crema chiaro e arancio corallo
 - Oceano: azzurro e blu
 - Bosco: verdi
 - Viola: viola
 - Tramonto: ambra calda
 - Notte: tema scuro
-Il tema colora subito tutta la cornice dell'app e applica alla pagina
-di Muse una tinta coordinata. La scelta resta salvata e si riapplica
+Il tema applica alla pagina di Muse una tinta coordinata. La scelta resta salvata e si riapplica
 da sola a ogni avvio.
 
 Nota onesta sulla tinta: la pagina dentro la finestra e' il Muse
@@ -44,7 +45,7 @@ E' gratuito con limiti di utilizzo; esistono piani a pagamento
 
 COME SI USA
 -----------
-1. Fai doppio clic su MuseDesktop-v2.0.0.exe: e' un programma
+1. Fai doppio clic su MuseDesktop-v2.1.0.exe: e' un programma
    portable, non serve installazione e non servono diritti di
    amministratore.
 2. La prima volta Windows SmartScreen potrebbe mostrare "Windows ha
@@ -74,7 +75,7 @@ programma e' quella originale di Muse, perche' dentro la finestra
 c'e' il servizio ufficiale di Meta. Muse Desktop NON e' un prodotto
 Meta e non contiene codice Meta: e' un programma originale e
 indipendente creato da Marco Gessa (Mardok), che apre il servizio
-ufficiale Muse in una finestra dedicata con cornice personalizzabile.
+ufficiale Muse in una finestra dedicata a schermo intero, con i colori personalizzabili dai pallini in alto.
 (c) 2026 Marco Gessa (Mardok) - Tutti i diritti riservati.
 Il programma e' gratuito per uso personale; il codice sorgente
 non e' pubblicato.

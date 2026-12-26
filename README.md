@@ -6,15 +6,15 @@
 
 **Muse, come un vero programma sul tuo PC Windows.**
 
-Muse Desktop porta Muse in una finestra tutta sua, separata dal browser e sempre a portata di clic: lo avvii dal desktop, accedi una volta sola e da quel momento Muse è lì, pronto a lavorare con te — esattamente come un'applicazione installata. E con la versione 2 puoi anche **cambiare i colori**: sei temi pronti, con un clic.
+Muse Desktop porta Muse in una finestra tutta sua, separata dal browser e sempre a portata di clic: lo avvii dal desktop, accedi una volta sola e da quel momento Muse è lì, pronto a lavorare con te — esattamente come un'applicazione installata. E puoi anche **cambiare i colori**: sei pallini in alto, un clic e la pagina di Muse cambia tinta.
 
-![Versione](https://img.shields.io/badge/versione-2.0.0-e8b64c)
+![Versione](https://img.shields.io/badge/versione-2.1.0-e8b64c)
 ![Piattaforma](https://img.shields.io/badge/piattaforma-Windows%2010%2F11-0078d4)
 ![Licenza](https://img.shields.io/badge/licenza-Proprietaria-red)
 
-![Screenshot reale di Muse Desktop](screenshot-muse-desktop-v2.png)
+![Screenshot reale di Muse Desktop](screenshot-muse-desktop-v2.1.png)
 
-*Screenshot reale di Muse Desktop 2.0.0: la cornice del programma con la barra laterale e i temi colore. La pagina di Muse si carica all'avvio, nell'area principale.*
+*Screenshot reale di Muse Desktop 2.1.0: solo Muse a schermo intero e, in alto, i sei pallini dei colori. La pagina di Muse si carica all'avvio e riempie tutta la finestra.*
 
 ## Cos'è Muse
 
@@ -30,11 +30,11 @@ Ogni Muse lavora su un computer cloud dedicato e protetto (Muse Secure VM). Muse
 - **Avvio immediato** — un doppio clic sull'icona e sei dentro, pronto a scrivere
 - **Accesso che resta salvato** — il programma conserva la sessione in un profilo proprio: accedi la prima volta e le successive entri diretto
 - **Tutta la potenza di Muse, invariata** — è il Muse ufficiale completo: conversazioni, obiettivi, documenti, contenuti e strumenti, identici alla versione web
-- **Colori a tua scelta** — sei temi pronti da cambiare con un clic, quando vuoi
+- **Colori a tua scelta** — sei pallini in alto nella finestra: un clic e cambi tinta, quando vuoi
 
-## I colori: sei temi con un clic
+## I colori: sei pallini in alto
 
-Nella barra laterale trovi la sezione **Colori**. Un clic e il tema si applica subito, e resta salvato per gli avvii successivi:
+Niente barre e niente pannelli: in alto, al centro della finestra, ci sono **sei pallini colorati** che stanno sopra la pagina senza occupare spazio (semitrasparenti, diventano pieni quando ci passi il mouse). Un clic su un pallino e il tema si applica subito alla pagina di Muse, e resta salvato per gli avvii successivi:
 
 - **Corallo** — il tema caldo della foto di presentazione, crema e corallo
 - **Oceano** — azzurri e blu profondi
@@ -43,12 +43,12 @@ Nella barra laterale trovi la sezione **Colori**. Un clic e il tema si applica s
 - **Tramonto** — arancio e ambra
 - **Notte** — tema scuro, riposante per gli occhi
 
-Il tema colora la cornice del programma e applica una tinta coordinata anche alla pagina di Muse.
+Il tema applica una tinta coordinata alla pagina di Muse: la pagina resta quella ufficiale, con il colore che hai scelto tu.
 
 ## Come si usa
 
-1. **Scarica** `MuseDesktop-v2.0.0-Windows.zip` dalla sezione **Releases** di questa pagina
-2. **Estrai** lo zip ed esegui `MuseDesktop-v2.0.0.exe` — è un programma portatile: non richiede installazione né diritti di amministratore
+1. **Scarica** `MuseDesktop-v2.1.0-Windows.zip` dalla sezione **Releases** di questa pagina
+2. **Estrai** lo zip ed esegui `MuseDesktop-v2.1.0.exe` — è un programma portatile: non richiede installazione né diritti di amministratore
 3. **Accedi** con il tuo account sulla pagina ufficiale di Muse e inizia a lavorare
 
 Al primo avvio, Windows SmartScreen potrebbe mostrare l'avviso "Windows ha protetto il tuo PC": accade per ogni programma nuovo privo di firma digitale commerciale. Se hai scaricato il file da questa pagina GitHub, scegli "Ulteriori info" → "Esegui comunque".
