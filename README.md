@@ -8,6 +8,10 @@ Muse Desktop porta Muse in una finestra tutta sua, separata dal browser e sempre
 ![Piattaforma](https://img.shields.io/badge/piattaforma-Windows%2010%2F11-0078d4)
 ![Licenza](https://img.shields.io/badge/licenza-Proprietaria-red)
 
+![Anteprima di Muse Desktop](anteprima-muse-desktop.png)
+
+*Anteprima illustrativa: Muse Desktop aperto su Windows, in una finestra dedicata a tutto schermo.*
+
 ## Perché Muse Desktop
 
 Chi lavora con Muse ogni giorno lo sa: dentro il browser, la conversazione finisce sepolta tra decine di schede, si chiude per sbaglio, si perde nel disordine. Muse Desktop risolve tutto questo alla radice:
