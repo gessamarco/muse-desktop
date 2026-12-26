@@ -1,46 +1,44 @@
 MUSE DESKTOP per Windows 10 / 11
-=============================================
-Programma originale creato per Marco Gessa il 26 dicembre 2026.
-Versione essenziale, senza aggiunte.
+==================================
+Muse, come un vero programma sul tuo PC.
 
 COSA FA
 -------
-- Apre Muse dal sito ufficiale https://muse.ai in una finestra-app
-  dedicata, separata dalle normali schede del browser.
-- Usa Microsoft Edge oppure Google Chrome (gia' presenti su Windows)
-  in modalita' app, con un profilo proprio e persistente:
-  il login resta salvato tra una sessione e l'altra.
-- Se non trova Edge/Chrome, apre muse.ai nel browser predefinito.
-
-COSA NON HA (volutamente)
---------------------------
-Nessun pannello aggiuntivo, nessuna registrazione clip/video,
-nessuno screenshot, nessun timer, nessuna nota, nessuno strumento extra.
+Muse Desktop porta Muse in una finestra tutta sua, separata
+dal browser: lo avvii dal desktop, accedi una volta sola e la
+sessione resta salvata in un profilo proprio e protetto.
+E' il Muse ufficiale completo, invariato, in una finestra
+pulita a schermo intero che si comporta come un'applicazione
+installata.
 
 COME SI USA
 -----------
-1. Fai doppio clic su MuseDesktop.exe (non serve installazione,
-   non servono diritti di amministratore).
+1. Fai doppio clic su MuseDesktop.exe: non serve installazione
+   e non servono diritti di amministratore.
 2. La prima volta Windows SmartScreen potrebbe mostrare
-   "Windows ha protetto il tuo PC": e' normale per i programmi
-   senza firma digitale commerciale. Clicca "Ulteriori info"
-   e poi "Esegui comunque" SOLO se hai scaricato il file
-   dalla pagina GitHub ufficiale github.com/gessamarco/muse-desktop
-3. Fai il login su muse.ai dentro la finestra che si apre.
-
-COSA NON E'
------------
-Non e' l'app nativa Meta e non contiene codice Meta.
-E' un avviatore originale: il servizio Muse resta quello
-ufficiale sul web.
+   "Windows ha protetto il tuo PC": e' l'avviso standard per i
+   programmi nuovi senza firma digitale commerciale. Clicca
+   "Ulteriori info" e poi "Esegui comunque" SOLO se hai
+   scaricato il file dalla pagina GitHub ufficiale
+   github.com/gessamarco/muse-desktop
+3. Accedi con il tuo account sulla pagina ufficiale di Muse.
 
 PRIVACY
 -------
-Il programma non raccoglie credenziali ne' dati. Il login lo fai
-tu, solo sul sito ufficiale muse.ai, dentro Edge/Chrome.
-I file del profilo sono in: %APPDATA%\MuseDesktop
+Le credenziali le inserisci solo tu, solo sulla pagina
+ufficiale di Muse. Il programma non raccoglie ne' trasmette
+dati personali. La sessione resta sul tuo computer, in:
+%APPDATA%\MuseDesktop
 
 REQUISITI
 ---------
-Windows 10 versione 2004 o successiva, oppure Windows 11, 64 bit.
-Microsoft Edge (preinstallato) oppure Google Chrome.
+Windows 10 versione 2004 o successiva, oppure Windows 11,
+64 bit, con Microsoft Edge oppure Google Chrome.
+
+INFORMAZIONI
+------------
+Muse Desktop e' un programma originale e indipendente di
+Marco Gessa (Mardok). Non e' l'applicazione ufficiale di Meta
+e non contiene codice Meta: apre il servizio ufficiale Muse
+(muse.ai) in una finestra dedicata del tuo PC.
+(c) 2026 Marco Gessa - Tutti i diritti riservati.
